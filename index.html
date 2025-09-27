@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Dell Precision 5540 — Product Page (Demo)</title>
+  <style>
+    /* Reset */
+    *{box-sizing:border-box;margin:0;padding:0}
+    html,body{font-family:Inter,ui-sans-serif,system-ui,Segoe UI,Roboto,Helvetica,Arial;line-height:1.4;color:#111;background:#f6f7fb}
+    a{color:inherit;text-decoration:none}
+
+    /* Page layout */
+    .container{max-width:1200px;margin:28px auto;padding:20px}
+    .grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start}
+
+    /* Breadcrumb */
+    .breadcrumb{font-size:13px;color:#6b7280;margin-bottom:12px}
+
+    /* Hero */
+    .card{background:#fff;border-radius:12px;padding:18px;box-shadow:0 6px 18px rgba(16,24,40,0.06)}
+    .gallery{display:flex;gap:14px}
+    .thumbs{width:84px;display:flex;flex-direction:column;gap:8px}
+    .thumb{width:84px;height:64px;border-radius:8px;overflow:hidden;cursor:pointer;border:2px solid transparent}
+    .thumb img{width:100%;height:100%;object-fit:cover;display:block}
+    .thumb.active{border-color:#2563eb}
+    .main-img{flex:1;min-height:360px;border-radius:12px;overflow:hidden;display:flex;align-items:center;justify-content:center;background:#eef2ff}
+    .main-img img{width:100%;height:100%;object-fit:cover;display:block}
+
+    /* Product info */
+    h1{font-size:22px;margin-bottom:8px}
+    .meta{color:#6b7280;font-size:14px;margin-bottom:14px}
+    .price-row{display:flex;align-items:center;gap:14px;margin:10px 0}
+    .price{font-size:20px;color:#111;font-weight:700}
+    .old-price{font-size:14px;color:#9ca3af;text-decoration:line-through}
+    .badge{background:#ecfeff;color:#065f46;padding:6px 10px;border-radius:999px;font-weight:600;font-size:13px}
+
+    /* Actions */
+    .actions{display:flex;gap:12px;margin-top:18px;flex-wrap:wrap}
+    .btn{padding:12px 16px;border-radius:10px;border:0;cursor:pointer;font-weight:700}
+    .btn-primary{background:#2563eb;color:#fff}
+    .btn-outline{background:#fff;border:1px solid #e6e9ef}
+    .qty{display:inline-flex;align-items:center;border:1px solid #e6e9ef;border-radius:10px;overflow:hidden}
+    .qty button{background:#fff;border:0;padding:10px 12px;cursor:pointer}
+    .qty input{width:48px;text-align:center;border:0;font-weight:700}
+
+    /* Specs */
+    .specs{margin-top:18px;border-top:1px dashed #e6e9ef;padding-top:16px}
+    .spec-list{display:flex;flex-wrap:wrap;gap:12px}
+    .spec-item{background:#f8fafc;padding:10px;border-radius:8px;font-size:13px}
+
+    /* Tabs */
+    .tabs{margin-top:20px}
+    .tab-list{display:flex;gap:12px;border-bottom:1px solid #eef2ff}
+    .tab{padding:10px 12px;cursor:pointer;border-radius:8px}
+    .tab.active{background:#eef2ff;font-weight:700}
+    .tab-panel{padding:16px 0}
+
+    /* Related */
+    h3{color: blue;}
+    .related-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+    .related-card{background:#fff;padding:12px;border-radius:10px;text-align:center}
+    .related-card img{width:100%;height:140px;object-fit:cover;border-radius:8px;margin-bottom:8px}
+
+    /* Responsive */
+    @media (max-width:900px){.grid{grid-template-columns:1fr}.thumbs{flex-direction:row;width:auto}.thumb{width:68px;height:54px}.related-grid{grid-template-columns:repeat(2,1fr)}}
+    @media (max-width:520px){.related-grid{grid-template-columns:1fr}}
+
+    /* tiny utilities */
+    .muted{color:#6b7280}
+    .flex{display:flex;align-items:center}
+    .space{height:18px}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="breadcrumb muted">Home / Laptops / Dell</div>
+
+    <div class="grid">
+      <!-- left: gallery -->
+      <div class="card">
+        <div class="gallery">
+          <div class="thumbs" id="thumbs" aria-label="Product thumbnails">
+            <div class="thumb active" data-src="https://laapak.com/wp-content/uploads/2025/01/5540_0002_5540-768x768.jpg" role="button" tabindex="0">
+              <img src="https://laapak.com/wp-content/uploads/2025/01/5540_0002_5540-768x768.jpg" alt="Dell Precision 5540 — angle 1">
+            </div>
+            <div class="thumb" data-src="https://laapak.com/wp-content/uploads/2025/01/5540-2-768x768.jpg" role="button" tabindex="0">
+              <img src="https://laapak.com/wp-content/uploads/2025/01/5540-2-768x768.jpg" alt="Dell Precision 5540 — angle 2">
+            </div>
+            <div class="thumb" data-src="https://laapak.com/wp-content/uploads/2025/01/5540-768x768.jpg" role="button" tabindex="0">
+              <img src="https://laapak.com/wp-content/uploads/2025/01/5540-768x768.jpg" alt="Dell Precision 5540 — angle 3">
+            </div>
+          </div>
+
+          <div class="main-img" id="mainImg">
+            <!-- initial main image matches the first thumbnail -->
+            <img src="https://laapak.com/wp-content/uploads/2025/01/5540_0002_5540-768x768.jpg" alt="Dell Precision 5540 main image">
+          </div>
+        </div>
+
+        <div class="space"></div>
+        <div class="flex">
+          <div style="flex:1">
+            <div class="muted">Free shipping • 1 year warranty</div>
+          </div>
+          <div class="muted">SKU: DELL-5540</div>
+        </div>
+
+      </div>
+
+      <!-- right: product info -->
+      <div>
+        <div class="card">
+          <h1 style="color: blue;">Dell Precision 5540 — Core i7 / 32GB / 1TB</h1>
+          <div class="meta">by <strong>Dell</strong> • Released 2019</div>
+
+          <div class="price-row">
+            <div class="price">EGP 45,000</div>
+            <div class="old-price">EGP 49,500</div>
+            <div class="badge">In Stock</div>
+          </div>
+
+          <p class="muted">A powerful mobile workstation for designers and engineers — thin, light and packed with pro-grade components.</p>
+
+          <div class="actions">
+            <div class="qty" aria-label="Quantity selector">
+              <button id="qtyDec" aria-label="Decrease quantity">-</button>
+              <input id="qty" type="text" value="1" aria-label="quantity" />
+              <button id="qtyInc" aria-label="Increase quantity">+</button>
+            </div>
+
+            <button class="btn btn-primary" id="addCart">Add to Cart</button>
+            <button class="btn btn-outline" id="buyNow">Buy Now</button>
+          </div>
+
+          <div class="specs">
+            <div class="spec-list">
+              <div class="spec-item">CPU: Intel Core i7-9750H</div>
+              <div class="spec-item">RAM: 32GB DDR4</div>
+              <div class="spec-item">Storage: 1TB NVMe SSD</div>
+              <div class="spec-item">GPU: NVIDIA Quadro T1000</div>
+              <div class="spec-item">Display: 15.6" 4K</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="space"></div>
+
+        <div class="card tabs">
+          <div class="tab-list" role="tablist">
+            <div class="tab active" data-tab="desc" role="tab" tabindex="0">Description</div>
+            <div class="tab" data-tab="specs" role="tab" tabindex="0">Full Specs</div>
+            <div class="tab" data-tab="reviews" role="tab" tabindex="0">Reviews</div>
+          </div>
+
+          <div class="tab-panel" id="desc">
+            <p>The Dell Precision 5540 is built for creators: fast CPUs, pro GPUs and a color-accurate 4K display. Great for CAD, 3D, and video editing.</p>
+            <ul style="margin-top:8px;list-style:disc;padding-left:18px;color:#374151">
+              <li>Thin & light chassis with pro-grade thermal design.</li>
+              <li>Up to 64GB memory support and dual NVMe storage.</li>
+              <li>Long battery life with rapid charge support.</li>
+            </ul>
+          </div>
+
+          <div class="tab-panel" id="specs" style="display:none">
+            <table style="width:100%;border-collapse:collapse">
+              <tbody>
+                <tr><td style="padding:8px;border-bottom:1px solid #f1f5f9;width:36%">Processor</td><td style="padding:8px;border-bottom:1px solid #f1f5f9">Intel Core i7-9750H (6 cores)</td></tr>
+                <tr><td style="padding:8px;border-bottom:1px solid #f1f5f9">Memory</td><td style="padding:8px;border-bottom:1px solid #f1f5f9">32GB DDR4</td></tr>
+                <tr><td style="padding:8px;border-bottom:1px solid #f1f5f9">Storage</td><td style="padding:8px;border-bottom:1px solid #f1f5f9">1TB NVMe SSD</td></tr>
+                <tr><td style="padding:8px;border-bottom:1px solid #f1f5f9">Graphics</td><td style="padding:8px;border-bottom:1px solid #f1f5f9">NVIDIA Quadro T1000</td></tr>
+                <tr><td style="padding:8px">Ports</td><td style="padding:8px">Thunderbolt 3, HDMI, SD card reader, 2×USB-A</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="tab-panel" id="reviews" style="display:none">
+            <div style="margin-bottom:10px">
+              <strong>4.6</strong> out of 5 — <span class="muted">(23 reviews)</span>
+            </div>
+            <blockquote style="border-left:3px solid #eef2ff;padding-left:12px;color:#374151">"Great performance for heavy apps — fans can get loud under full load." — <em>R. Ahmed</em></blockquote>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="space"></div>
+
+    <div class="card">
+      <h3 style="margin-bottom:12px">Related products</h3>
+      <div class="related-grid">
+        <div class="related-card">
+          <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=800&q=60" alt="Macbook pro m2">
+          <div style="font-weight:700">Macbook pro m2</div>
+          <div class="muted">From EGP 70,000</div>
+        </div>
+        <div class="related-card">
+          <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=800&q=60" alt="Macbook pro m1">
+          <div style="font-weight:700">Macbook pro m1</div>
+          <div class="muted">From EGP 50,000</div>
+        </div>
+        <video src="PixVerse_V5_Image_Text_360P_Create_a_professio (3).mp4" height="300px" controls></video>
+      </div>
+    </div>
+
+    <div class="space"></div>
+
+    <footer style="text-align:center;color:#6b7280;font-size:13px;padding:18px">Demo product page — layout inspired by a typical ecommerce product detail page.</footer>
+  </div>
+
+  <script>
+    // Simple gallery switching with image preloading and keyboard accessibility
+    const thumbs = document.getElementById('thumbs')
+    const mainImg = document.getElementById('mainImg').querySelector('img')
+
+    function preloadImg(src){
+      const i = new Image()
+      i.src = src
+    }
+
+    thumbs.addEventListener('click', (e)=>{
+      const thumb = e.target.closest('.thumb')
+      if(!thumb) return
+      document.querySelectorAll('.thumb').forEach(t=>t.classList.remove('active'))
+      thumb.classList.add('active')
+      const src = thumb.getAttribute('data-src')
+      preloadImg(src)
+      mainImg.src = src
+    })
+
+    // allow keyboard activation on thumbnails (Enter / Space)
+    thumbs.addEventListener('keydown', (e)=>{
+      const thumb = e.target.closest('.thumb')
+      if(!thumb) return
+      if(e.key === 'Enter' || e.key === ' '){
+        e.preventDefault()
+        thumb.click()
+      }
+    })
+
+    // Quantity
+    const qtyInput = document.getElementById('qty')
+    document.getElementById('qtyInc').addEventListener('click', ()=>{
+      const current = parseInt(qtyInput.value, 10) || 1
+      qtyInput.value = Math.max(1, current + 1)
+    })
+    document.getElementById('qtyDec').addEventListener('click', ()=>{
+      const current = parseInt(qtyInput.value, 10) || 1
+      qtyInput.value = Math.max(1, current - 1)
+    })
+    qtyInput.addEventListener('input', ()=>{
+      qtyInput.value = qtyInput.value.replace(/[^0-9]/g,'') || '1'
+    })
+
+    // Tabs
+    document.querySelectorAll('.tab').forEach(t=>{
+      t.addEventListener('click', ()=>{
+        document.querySelectorAll('.tab').forEach(x=>x.classList.remove('active'))
+        t.classList.add('active')
+        const target = t.getAttribute('data-tab')
+        document.querySelectorAll('.tab-panel').forEach(p=>p.style.display='none')
+        const el = document.getElementById(target)
+        if(el) el.style.display='block'
+      })
+      // keyboard activation
+      t.addEventListener('keydown', (e)=>{
+        if(e.key === 'Enter' || e.key === ' '){ e.preventDefault(); t.click() }
+      })
+    })
+
+    // Add to cart demo (stores to localStorage as simple example)
+    document.getElementById('addCart').addEventListener('click', ()=>{
+      const q = parseInt(qtyInput.value, 10) || 1
+      const cart = JSON.parse(localStorage.getItem('cart_demo') || '[]')
+      cart.push({sku:'DELL-5540', qty:q})
+      localStorage.setItem('cart_demo', JSON.stringify(cart))
+      alert('Added '+q+' item(s) to cart — demo only.')
+    })
+
+    document.getElementById('buyNow').addEventListener('click', ()=>{
+      alert('Proceeding to checkout — demo only.')
+    })
+  </script>
+</body>
+</html>
